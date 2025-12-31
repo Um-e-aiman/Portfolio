@@ -1,0 +1,55 @@
+.skills {
+  padding: 80px 40px;
+  background: white;
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+/* Container */
+.skills-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Card */
+.skill-card {
+  margin-bottom: 25px;
+}
+
+/* Info */
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+/* Progress bar */
+.progress-bar {
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  border-radius: 10px;
+  transition: 0.6s;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .skills {
+    padding: 60px 20px;
+  }
+
+  .skills h2 {
+    font-size: 28px;
+  }
+}
